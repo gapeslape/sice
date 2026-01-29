@@ -1,0 +1,1 @@
+/Users/gapasapa/dev/sice/src/sice/crawl/parsers/amswh.avature.net/job.py

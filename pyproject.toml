@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sice"
+version = "0.1.0"
+description = "Self-improving crawler engine for Avature job portals"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "requests",
+    "python-dotenv",
+    "beautifulsoup4",
+]
+
+[project.scripts]
+discover = "sice.discover.cli:main"
+crawl = "sice.crawl.cli:main"
+explore = "sice.explore.cli:main"
+generate = "sice.generate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
