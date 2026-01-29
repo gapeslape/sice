@@ -8,6 +8,23 @@ The engine automatically applies existing parsers for a domain. If no working pa
 
 NOTE: You must have gemini installed and configured to use self-improvement features.
 
+## Installation
+
+```bash
+git clone git@github.com:gapeslape/sice.git && cd sice
+pyenv virtualenv sice
+pyenv activate sice
+pip install -e .
+```
+### Download and explore parsed data
+
+Download parsed data [here](https://drive.google.com/file/d/1NqG4cSYp5KfVfUC8aoZDPOIHBS1NIAk5/view). Extract and explore:
+
+```
+tar -xzf sites.tar.gz
+explore
+```
+
 ## Commands
 
 All commands support the `--help` flag for detailed parameter information.
