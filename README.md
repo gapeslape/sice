@@ -18,10 +18,19 @@ pip install -e .
 ```
 ### Download and explore parsed data
 
-Download parsed data [here](https://drive.google.com/file/d/1NqG4cSYp5KfVfUC8aoZDPOIHBS1NIAk5/view). Extract and explore:
+Download the parsed data archive from Google Drive:
+https://drive.google.com/file/d/1NqG4cSYp5KfVfUC8aoZDPOIHBS1NIAk5/view
 
-```
+1) Save it as `sites.tar.gz` in the repository root (same folder as `pyproject.toml`).
+2) Extract it:
+
+```bash
 tar -xzf sites.tar.gz
+```
+
+3) Explore it:
+
+```bash
 explore
 ```
 
